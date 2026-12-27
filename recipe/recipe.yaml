@@ -12,7 +12,7 @@ source:
   target_directory: ${{ name }}
 
 build:
-  number: 0
+  number: 1
   skip:
     - if: win or osx
       then: true
@@ -31,9 +31,9 @@ requirements:
     - ${{ compiler('cxx') }}
     - make
   host:
-    - octave >=4.0.1
+    - octave
   run:
-    - octave >=4.0.1
+    - octave
 
 tests:
   - script: |
